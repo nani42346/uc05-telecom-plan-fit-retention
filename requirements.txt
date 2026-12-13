@@ -1,0 +1,34 @@
+# UC05 Telecom Plan Fit and Retention
+# Versions are the ones the notebook was last run with (Python 3.11.9).
+
+# Core data and analysis
+pandas==3.1.1
+numpy==2.4.6
+pyarrow==26.0.1
+scipy==1.17.1
+statsmodels==0.15.0
+
+# Visualisation
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Machine learning
+scikit-learn==1.9.1
+joblib==1.6.0
+tensorflow==2.21.0
+
+# Data intake (HTTP GET)
+requests==2.34.2
+
+# SQL section (Phase 7 connects to a local MySQL database)
+SQLAlchemy==2.1.10
+PyMySQL==1.2.4
+cryptography==51.0.1
+
+# Notebook
+notebook==7.6.6
+ipykernel==7.4.0
+
+# Phase 2 also imports torch, only to print whether a GPU is available.
+# Install the build that matches your machine (CPU or CUDA) from https://pytorch.org
+torch

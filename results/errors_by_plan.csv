@@ -1,0 +1,5 @@
+plan_type,Total_Customers,False_Positives,False_Negatives,Total_Errors,Error_Rate_Pct
+Basic,29457,6322,1954,8276,28.1
+Premium,26206,5726,1737,7463,28.48
+Standard,35735,7805,2333,10138,28.37
+Unlimited,13746,2657,1004,3661,26.63

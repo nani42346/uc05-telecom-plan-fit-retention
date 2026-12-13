@@ -1,0 +1,8 @@
+Cost Component,No-Contact Baseline,Review Queue Scenario
+Missed Churn Events,18002,13740
+Unnecessary Contacts,0,4146
+Number of Contacts,0,8557
+Missed Churn Cost,1800200,1374000
+Unnecessary Contact Cost,0,20730
+Contact Cost,0,8557
+Total Simulated Cost,1800200,1403287

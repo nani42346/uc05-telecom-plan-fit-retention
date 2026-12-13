@@ -1,0 +1,5 @@
+plan_type,total_records,known_outcomes,churned_records,churn_rate_pct
+Basic,165950,163040,27440.0,16.83
+Premium,148691,146183,24889.0,17.03
+Standard,200706,197239,33343.0,16.9
+Unlimited,77453,76114,12889.0,16.93

@@ -1,0 +1,6 @@
+region,Total_Customers,False_Positives,False_Negatives,Total_Errors,Error_Rate_Pct
+Central,16625,3504,1140,4644,27.93
+East,16750,3865,1167,5032,30.04
+North,25408,5210,1683,6893,27.13
+South,26448,6048,1681,7729,29.22
+West,19913,3883,1357,5240,26.31

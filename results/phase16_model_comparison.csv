@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,PR-AUC,Review_Count,Review_Capacity_Pct,Churn_Customers_Identified,Precision_at_8%,Recall_at_8%
+Logistic Regression,0.7011,0.3142,0.647,0.423,0.7411,0.3908,8386,8.0,4249,0.5067,0.2394
+Random Forest,0.7202,0.3268,0.6157,0.4269,0.7414,0.4033,8386,8.0,4341,0.5176,0.2446

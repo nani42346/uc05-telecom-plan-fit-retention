@@ -1,0 +1,5 @@
+contract_type,Total_Customers,False_Positives,False_Negatives,Total_Errors,Error_Rate_Pct
+Annual,31536,4327,2208,6535,20.72
+Month-to-month,40918,11656,2632,14288,34.92
+Prepaid,24228,5628,1592,7220,29.8
+Two-year,8462,899,596,1495,17.67

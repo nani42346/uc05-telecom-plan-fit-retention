@@ -1,0 +1,3 @@
+Stage,Number of rows
+Original raw dataset,600000
+After exact duplicate removal,592800

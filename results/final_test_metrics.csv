@@ -1,0 +1,10 @@
+Metric,Value
+Selected Model,Random Forest
+Eligible Unique Customers,106974
+Review Capacity (%),8
+Selected Customers,8557
+Known Customers Selected,8408
+Actual Churners Identified,4262
+Total Actual Churners,18002
+Precision@8 (%),50.69
+Recall@8 (%),23.68
