@@ -17,6 +17,21 @@ The output is a review aid. It does not send offers and does not show that outre
 | Simulated cost, queue against no contact | 1,403,287 against 1,800,200 units |
 | Next-month usage regression (test) | MAE 4.30 GB, R² 0.952 |
 
+## Presentation
+
+A 16-slide HTML presentation of the project is in [`presentation/index.html`](presentation/index.html). Download the file and open it in a browser. Move with the arrow keys or the on-screen buttons, and hover the cards and bars for detail.
+
+| | |
+|---|---|
+| ![Slide 1: Title](docs/screenshots/slide-01.png) | ![Slide 2: The question](docs/screenshots/slide-02.png) |
+| ![Slide 3: Data cleaning](docs/screenshots/slide-03.png) | ![Slide 4: Churn at a glance](docs/screenshots/slide-04.png) |
+| ![Slide 5: What moves churn](docs/screenshots/slide-05.png) | ![Slide 6: Service experience](docs/screenshots/slide-06.png) |
+| ![Slide 7: Validation design](docs/screenshots/slide-07.png) | ![Slide 8: Model comparison](docs/screenshots/slide-08.png) |
+| ![Slide 9: The 8% queue](docs/screenshots/slide-09.png) | ![Slide 10: What the queue buys](docs/screenshots/slide-10.png) |
+| ![Slide 11: Simulated cost](docs/screenshots/slide-11.png) | ![Slide 12: Error analysis](docs/screenshots/slide-12.png) |
+| ![Slide 13: Usage prediction](docs/screenshots/slide-13.png) | ![Slide 14: Customer segments](docs/screenshots/slide-14.png) |
+| ![Slide 15: Limitations](docs/screenshots/slide-15.png) | ![Slide 16: Next steps](docs/screenshots/slide-16.png) |
+
 ## Deliverables
 
 | Required deliverable | Where it is |
@@ -25,6 +40,7 @@ The output is a review aid. It does not send offers and does not show that outre
 | Sponsor summary | [`reports/sponsor_summary.md`](reports/sponsor_summary.md) |
 | Model evidence | [`reports/model_evidence.md`](reports/model_evidence.md) |
 | Decision note | [`reports/decision_note.md`](reports/decision_note.md) |
+| Presentation (extra) | [`presentation/index.html`](presentation/index.html) |
 
 ## Repository structure
 
@@ -40,6 +56,9 @@ The output is a review aid. It does not send offers and does not show that outre
 │   └── kpis/
 ├── figures/                      28 charts extracted from the notebook outputs
 ├── models/                       Small saved models and preprocessors
+├── presentation/
+│   └── index.html                16-slide HTML presentation
+├── docs/screenshots/             Slide screenshots used in this README
 ├── requirements.txt
 └── README.md
 ```
